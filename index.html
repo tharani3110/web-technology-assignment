@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Styling Techniques Showcase</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Internal CSS -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f4f4f9;
+    }
+
+    h1 {
+      color: darkblue;
+      text-align: center;
+      text-decoration: underline;
+    }
+
+    .card {
+      border: 2px solid #444;
+      border-radius: 12px;
+      padding: 15px;
+      margin: 20px auto;
+      max-width: 600px;
+      background: white;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .highlight {
+      color: red;
+      font-weight: bold;
+    }
+
+    .gradient-box {
+      background: linear-gradient(to right, #ff9966, #ff5e62);
+      padding: 20px;
+      color: white;
+      text-align: center;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Styling Techniques Showcase</h1>
+
+  <!-- Inline CSS -->
+  <p style="color: green; font-size: 18px; text-align: center;">
+    This paragraph uses <b>Inline CSS</b> (applied directly in the tag).
+  </p>
+
+  <!-- Internal CSS -->
+  <div class="card">
+    <h2>Internal CSS Card</h2>
+    <p>This box is styled using <span class="highlight">Internal CSS</span>.</p>
+  </div>
+
+  <!-- External CSS Example -->
+  <div class="box">
+    <h2>External CSS Box</h2>
+    <p>This box is styled with an <span class="highlight">External CSS file</span>.</p>
+  </div>
+
+  <!-- Gradient + Hover Effect -->
+  <div class="gradient-box">
+    <h2>Gradient Styling</h2>
+    <p>Background gradient applied using internal CSS.</p>
+  </div>
+
+</body>
+</html>
